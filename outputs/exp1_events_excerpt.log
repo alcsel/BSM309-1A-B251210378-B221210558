@@ -1,0 +1,182 @@
+﻿=== LOG OZETI (Toplam 69226 satir; ilk 120 ve son 60 satir) ===
+[000.001s] [SISTEM    ] Simulasyon baslatiliyor (4 is parcacigi, 60 sn)...
+[000.001s] [SISTEM    ] Kilitlenme tespit modulu baslatildi (RAG/WFG tarama periyodu: 50 ms)
+[000.001s] [SISTEM    ] Uretici P1 baslatildi -> A (aralik: 10 ms)
+[000.001s] [SISTEM    ] Uretici P2 baslatildi -> A (aralik: 10 ms)
+[000.001s] [SISTEM    ] Tuketici C2 baslatildi <- A (sure: 10 ms)
+[000.001s] [SISTEM    ] Tuketici C1 baslatildi <- A (sure: 10 ms)
+[000.011s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini aldi
+[000.011s] [URETIM    ] Is parcacigi P2, A tamponuna oge #200001 ekledi (doluluk: 1/6)
+[000.011s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini birakti
+[000.011s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini aldi
+[000.011s] [TUKETIM   ] Is parcacigi C2, A tamponundan oge #200001 tuketti (doluluk: 0/6)
+[000.011s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini birakti
+[000.011s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini aldi
+[000.011s] [URETIM    ] Is parcacigi P1, A tamponuna oge #100001 ekledi (doluluk: 1/6)
+[000.011s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini birakti
+[000.011s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini aldi
+[000.011s] [TUKETIM   ] Is parcacigi C1, A tamponundan oge #100001 tuketti (doluluk: 0/6)
+[000.011s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini birakti
+[000.021s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini aldi
+[000.021s] [URETIM    ] Is parcacigi P2, A tamponuna oge #200002 ekledi (doluluk: 1/6)
+[000.021s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini birakti
+[000.021s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini aldi
+[000.021s] [TUKETIM   ] Is parcacigi C1, A tamponundan oge #200002 tuketti (doluluk: 0/6)
+[000.021s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini birakti
+[000.021s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini aldi
+[000.021s] [URETIM    ] Is parcacigi P1, A tamponuna oge #100002 ekledi (doluluk: 1/6)
+[000.021s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini birakti
+[000.021s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini aldi
+[000.021s] [TUKETIM   ] Is parcacigi C2, A tamponundan oge #100002 tuketti (doluluk: 0/6)
+[000.021s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini birakti
+[000.032s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini aldi
+[000.032s] [URETIM    ] Is parcacigi P2, A tamponuna oge #200003 ekledi (doluluk: 1/6)
+[000.032s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini birakti
+[000.032s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini aldi
+[000.032s] [URETIM    ] Is parcacigi P1, A tamponuna oge #100003 ekledi (doluluk: 2/6)
+[000.032s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini birakti
+[000.032s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini aldi
+[000.032s] [TUKETIM   ] Is parcacigi C2, A tamponundan oge #200003 tuketti (doluluk: 1/6)
+[000.032s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini birakti
+[000.032s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini aldi
+[000.032s] [TUKETIM   ] Is parcacigi C1, A tamponundan oge #100003 tuketti (doluluk: 0/6)
+[000.032s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini birakti
+[000.042s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini aldi
+[000.042s] [URETIM    ] Is parcacigi P2, A tamponuna oge #200004 ekledi (doluluk: 1/6)
+[000.043s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini birakti
+[000.043s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini aldi
+[000.043s] [TUKETIM   ] Is parcacigi C1, A tamponundan oge #200004 tuketti (doluluk: 0/6)
+[000.043s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini birakti
+[000.043s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini aldi
+[000.043s] [URETIM    ] Is parcacigi P1, A tamponuna oge #100004 ekledi (doluluk: 1/6)
+[000.043s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini birakti
+[000.043s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini aldi
+[000.043s] [TUKETIM   ] Is parcacigi C2, A tamponundan oge #100004 tuketti (doluluk: 0/6)
+[000.043s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini birakti
+[000.053s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini aldi
+[000.053s] [URETIM    ] Is parcacigi P1, A tamponuna oge #100005 ekledi (doluluk: 1/6)
+[000.053s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini birakti
+[000.053s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini aldi
+[000.053s] [TUKETIM   ] Is parcacigi C2, A tamponundan oge #100005 tuketti (doluluk: 0/6)
+[000.053s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini birakti
+[000.053s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini aldi
+[000.053s] [URETIM    ] Is parcacigi P2, A tamponuna oge #200005 ekledi (doluluk: 1/6)
+[000.053s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini birakti
+[000.053s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini aldi
+[000.053s] [TUKETIM   ] Is parcacigi C1, A tamponundan oge #200005 tuketti (doluluk: 0/6)
+[000.053s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini birakti
+[000.063s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini aldi
+[000.063s] [URETIM    ] Is parcacigi P1, A tamponuna oge #100006 ekledi (doluluk: 1/6)
+[000.063s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini birakti
+[000.063s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini aldi
+[000.063s] [TUKETIM   ] Is parcacigi C1, A tamponundan oge #100006 tuketti (doluluk: 0/6)
+[000.063s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini birakti
+[000.063s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini aldi
+[000.063s] [URETIM    ] Is parcacigi P2, A tamponuna oge #200006 ekledi (doluluk: 1/6)
+[000.063s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini birakti
+[000.063s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini aldi
+[000.063s] [TUKETIM   ] Is parcacigi C2, A tamponundan oge #200006 tuketti (doluluk: 0/6)
+[000.063s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini birakti
+[000.074s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini aldi
+[000.074s] [URETIM    ] Is parcacigi P2, A tamponuna oge #200007 ekledi (doluluk: 1/6)
+[000.074s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini birakti
+[000.074s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini aldi
+[000.074s] [TUKETIM   ] Is parcacigi C2, A tamponundan oge #200007 tuketti (doluluk: 0/6)
+[000.074s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini birakti
+[000.074s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini aldi
+[000.074s] [URETIM    ] Is parcacigi P1, A tamponuna oge #100007 ekledi (doluluk: 1/6)
+[000.074s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini birakti
+[000.074s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini aldi
+[000.074s] [TUKETIM   ] Is parcacigi C1, A tamponundan oge #100007 tuketti (doluluk: 0/6)
+[000.074s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini birakti
+[000.084s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini aldi
+[000.084s] [URETIM    ] Is parcacigi P1, A tamponuna oge #100008 ekledi (doluluk: 1/6)
+[000.084s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini birakti
+[000.084s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini aldi
+[000.084s] [TUKETIM   ] Is parcacigi C1, A tamponundan oge #100008 tuketti (doluluk: 0/6)
+[000.084s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini birakti
+[000.084s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini aldi
+[000.084s] [URETIM    ] Is parcacigi P2, A tamponuna oge #200008 ekledi (doluluk: 1/6)
+[000.084s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini birakti
+[000.084s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini aldi
+[000.084s] [TUKETIM   ] Is parcacigi C2, A tamponundan oge #200008 tuketti (doluluk: 0/6)
+[000.084s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini birakti
+[000.094s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini aldi
+[000.094s] [URETIM    ] Is parcacigi P1, A tamponuna oge #100009 ekledi (doluluk: 1/6)
+[000.094s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini birakti
+[000.094s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini aldi
+[000.094s] [TUKETIM   ] Is parcacigi C1, A tamponundan oge #100009 tuketti (doluluk: 0/6)
+[000.094s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini birakti
+[000.095s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini aldi
+[000.095s] [URETIM    ] Is parcacigi P2, A tamponuna oge #200009 ekledi (doluluk: 1/6)
+[000.095s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini birakti
+[000.095s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini aldi
+[000.095s] [TUKETIM   ] Is parcacigi C2, A tamponundan oge #200009 tuketti (doluluk: 0/6)
+[000.095s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini birakti
+[000.105s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini aldi
+[000.105s] [URETIM    ] Is parcacigi P1, A tamponuna oge #100010 ekledi (doluluk: 1/6)
+[000.105s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini birakti
+[000.105s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini aldi
+[000.105s] [TUKETIM   ] Is parcacigi C1, A tamponundan oge #100010 tuketti (doluluk: 0/6)
+[000.105s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini birakti
+... [ara satirlar ozetleme amaciyla kisaltildi] ...
+[059.951s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini birakti
+[059.951s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini aldi
+[059.951s] [TUKETIM   ] Is parcacigi C1, A tamponundan oge #205764 tuketti (doluluk: 5/6)
+[059.951s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini birakti
+[059.951s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini aldi
+[059.951s] [TUKETIM   ] Is parcacigi C2, A tamponundan oge #105761 tuketti (doluluk: 4/6)
+[059.951s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini birakti
+[059.952s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini aldi
+[059.952s] [URETIM    ] Is parcacigi P2, A tamponuna oge #205767 ekledi (doluluk: 5/6)
+[059.952s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini birakti
+[059.962s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini aldi
+[059.962s] [URETIM    ] Is parcacigi P1, A tamponuna oge #105764 ekledi (doluluk: 6/6)
+[059.962s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini birakti
+[059.962s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini aldi
+[059.962s] [TUKETIM   ] Is parcacigi C2, A tamponundan oge #205765 tuketti (doluluk: 5/6)
+[059.962s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini birakti
+[059.962s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini aldi
+[059.962s] [TUKETIM   ] Is parcacigi C1, A tamponundan oge #105762 tuketti (doluluk: 4/6)
+[059.962s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini birakti
+[059.963s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini aldi
+[059.963s] [URETIM    ] Is parcacigi P2, A tamponuna oge #205768 ekledi (doluluk: 5/6)
+[059.963s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini birakti
+[059.972s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini aldi
+[059.972s] [URETIM    ] Is parcacigi P1, A tamponuna oge #105765 ekledi (doluluk: 6/6)
+[059.972s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini birakti
+[059.972s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini aldi
+[059.972s] [TUKETIM   ] Is parcacigi C1, A tamponundan oge #205766 tuketti (doluluk: 5/6)
+[059.972s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini birakti
+[059.972s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini aldi
+[059.972s] [TUKETIM   ] Is parcacigi C2, A tamponundan oge #105763 tuketti (doluluk: 4/6)
+[059.972s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini birakti
+[059.973s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini aldi
+[059.973s] [URETIM    ] Is parcacigi P2, A tamponuna oge #205769 ekledi (doluluk: 5/6)
+[059.973s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini birakti
+[059.982s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini aldi
+[059.982s] [URETIM    ] Is parcacigi P1, A tamponuna oge #105766 ekledi (doluluk: 6/6)
+[059.982s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini birakti
+[059.982s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini aldi
+[059.982s] [TUKETIM   ] Is parcacigi C1, A tamponundan oge #205767 tuketti (doluluk: 5/6)
+[059.982s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini birakti
+[059.983s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini aldi
+[059.983s] [TUKETIM   ] Is parcacigi C2, A tamponundan oge #105764 tuketti (doluluk: 4/6)
+[059.983s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini birakti
+[059.983s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini aldi
+[059.983s] [URETIM    ] Is parcacigi P2, A tamponuna oge #205770 ekledi (doluluk: 5/6)
+[059.983s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini birakti
+[059.992s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini aldi
+[059.992s] [TUKETIM   ] Is parcacigi C1, A tamponundan oge #205768 tuketti (doluluk: 4/6)
+[059.992s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini birakti
+[059.992s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini aldi
+[059.992s] [URETIM    ] Is parcacigi P1, A tamponuna oge #105767 ekledi (doluluk: 5/6)
+[059.992s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini birakti
+[059.993s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini aldi
+[059.993s] [TUKETIM   ] Is parcacigi C2, A tamponundan oge #105765 tuketti (doluluk: 4/6)
+[059.993s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini birakti
+[059.993s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini aldi
+[059.994s] [URETIM    ] Is parcacigi P2, A tamponuna oge #205771 ekledi (doluluk: 5/6)
+[059.994s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini birakti
+[060.001s] [SISTEM    ] Calisma suresi tamamlandi; is parcaciklari sonlandiriliyor...
+[060.003s] [SISTEM    ] Kilitlenme tespit modulu sonlandirildi.

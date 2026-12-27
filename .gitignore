@@ -1,0 +1,11 @@
+# Derleme ciktilari
+build/
+*.o
+*.exe
+os_proje
+
+# Paketleme ve gecici rapor dosyalari
+*.zip
+docs/report_generator/report_rendered.html
+__pycache__/
+*.pyc

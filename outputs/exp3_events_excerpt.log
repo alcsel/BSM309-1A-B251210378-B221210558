@@ -1,0 +1,232 @@
+﻿=== LOG OZETI (Toplam 19401 satir; ilk 150 ve son 80 satir) ===
+[000.000s] [SISTEM    ] Simulasyon baslatiliyor (9 is parcacigi, 60 sn)...
+[000.001s] [SISTEM    ] Kilitlenme tespit modulu baslatildi (RAG/WFG tarama periyodu: 50 ms)
+[000.001s] [SISTEM    ] Uretici P1 baslatildi -> A (aralik: 10 ms)
+[000.001s] [SISTEM    ] Uretici P2 baslatildi -> A (aralik: 10 ms)
+[000.001s] [SISTEM    ] Uretici P4 baslatildi -> B (aralik: 10 ms)
+[000.001s] [SISTEM    ] Uretici P3 baslatildi -> B (aralik: 10 ms)
+[000.001s] [SISTEM    ] Aktarici C1 baslatildi: A -> C1 -> B (sure: 10 ms, YAPAY KILITLENME MODU: once A_MUTEX sonra B_MUTEX)
+[000.001s] [SISTEM    ] Aktarici C3 baslatildi: B -> C3 -> A (sure: 10 ms, YAPAY KILITLENME MODU: once B_MUTEX sonra A_MUTEX)
+[000.001s] [SISTEM    ] Aktarici C2 baslatildi: A -> C2 -> B (sure: 10 ms, YAPAY KILITLENME MODU: once A_MUTEX sonra B_MUTEX)
+[000.001s] [SISTEM    ] Tuketici C4 baslatildi <- A (sure: 10 ms)
+[000.001s] [SISTEM    ] Tuketici C5 baslatildi <- B (sure: 10 ms)
+[000.011s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini aldi
+[000.011s] [URETIM    ] Is parcacigi P2, A tamponuna oge #200001 ekledi (doluluk: 1/5)
+[000.011s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini birakti
+[000.011s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini aldi
+[000.011s] [URETIM    ] Is parcacigi P1, A tamponuna oge #100001 ekledi (doluluk: 2/5)
+[000.011s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini birakti
+[000.011s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini aldi
+[000.011s] [SENK      ] Is parcacigi P4, B_MUTEX kilidini aldi
+[000.011s] [URETIM    ] Is parcacigi P4, B tamponuna oge #400001 ekledi (doluluk: 1/5)
+[000.011s] [SENK      ] Is parcacigi P4, B_MUTEX kilidini birakti
+[000.011s] [SENK      ] Is parcacigi P3, B_MUTEX kilidini aldi
+[000.011s] [URETIM    ] Is parcacigi P3, B tamponuna oge #300001 ekledi (doluluk: 2/5)
+[000.011s] [SENK      ] Is parcacigi P3, B_MUTEX kilidini birakti
+[000.011s] [SENK      ] Is parcacigi C3, B_MUTEX kilidini aldi
+[000.051s] [KILITLENME] DEADLOCK TESPIT EDILDI (#1)! WFG Cevrimi: [C1 -> C3 -> C1] | RAG: [C1 -(B_MUTEX)-> C3 -(A_MUTEX)-> C1] | Bloke (9): P1(KILIT:A), P2(KILIT:A), P3(KILIT:B), P4(KILIT:B), C1(KILIT:B), C2(KILIT:A), C3(KILIT:A), C4(BOS:A), C5(KILIT:B)
+[000.051s] [KURTARMA  ] Kurban secilen is parcacigi: C1 (toplam secilme: 1) -> kilit geri alma (rollback) tetiklendi
+[000.063s] [KURTARMA  ] Is parcacigi C1 geri alma (rollback) uyguluyor: A_MUTEX kilidi birakildi, B_MUTEX talebi iptal edildi
+[000.063s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini birakti
+[000.063s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini aldi
+[000.063s] [URETIM    ] Is parcacigi P1, A tamponuna oge #100002 ekledi (doluluk: 3/5)
+[000.063s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini birakti
+[000.063s] [SENK      ] Is parcacigi C4, A_MUTEX kilidini aldi
+[000.063s] [TUKETIM   ] Is parcacigi C4, A tamponundan oge #200001 tuketti (doluluk: 2/5)
+[000.063s] [SENK      ] Is parcacigi C4, A_MUTEX kilidini birakti
+[000.063s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini aldi
+[000.063s] [URETIM    ] Is parcacigi P2, A tamponuna oge #200002 ekledi (doluluk: 3/5)
+[000.064s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini birakti
+[000.064s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini aldi
+[000.101s] [KILITLENME] DEADLOCK TESPIT EDILDI (#2)! WFG Cevrimi: [C2 -> C3 -> C2] | RAG: [C2 -(B_MUTEX)-> C3 -(A_MUTEX)-> C2] | Bloke (9): P1(KILIT:A), P2(KILIT:A), P3(KILIT:B), P4(KILIT:B), C1(KILIT:A), C2(KILIT:B), C3(KILIT:A), C4(KILIT:A), C5(KILIT:B)
+[000.101s] [KURTARMA  ] Kurban secilen is parcacigi: C2 (toplam secilme: 1) -> kilit geri alma (rollback) tetiklendi
+[000.125s] [KURTARMA  ] Is parcacigi C2 geri alma (rollback) uyguluyor: A_MUTEX kilidi birakildi, B_MUTEX talebi iptal edildi
+[000.125s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini birakti
+[000.125s] [SENK      ] Is parcacigi C3, A_MUTEX kilidini aldi
+[000.125s] [SENK      ] Is parcacigi C3, A_MUTEX kilidini birakti
+[000.125s] [SENK      ] Is parcacigi C3, B_MUTEX kilidini birakti
+[000.125s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini aldi
+[000.125s] [SENK      ] Is parcacigi C5, B_MUTEX kilidini aldi
+[000.125s] [TUKETIM   ] Is parcacigi C5, B tamponundan oge #400001 tuketti (doluluk: 1/5)
+[000.125s] [SENK      ] Is parcacigi C5, B_MUTEX kilidini birakti
+[000.125s] [SENK      ] Is parcacigi P3, B_MUTEX kilidini aldi
+[000.125s] [URETIM    ] Is parcacigi P3, B tamponuna oge #300002 ekledi (doluluk: 2/5)
+[000.125s] [SENK      ] Is parcacigi P3, B_MUTEX kilidini birakti
+[000.125s] [SENK      ] Is parcacigi P4, B_MUTEX kilidini aldi
+[000.125s] [URETIM    ] Is parcacigi P4, B tamponuna oge #400002 ekledi (doluluk: 3/5)
+[000.125s] [SENK      ] Is parcacigi P4, B_MUTEX kilidini birakti
+[000.128s] [SENK      ] Is parcacigi C3, B_MUTEX kilidini aldi
+[000.151s] [KILITLENME] DEADLOCK TESPIT EDILDI (#3)! WFG Cevrimi: [C1 -> C3 -> C1] | RAG: [C1 -(B_MUTEX)-> C3 -(A_MUTEX)-> C1] | Bloke (9): P1(KILIT:A), P2(KILIT:A), P3(KILIT:B), P4(KILIT:B), C1(KILIT:B), C2(KILIT:A), C3(KILIT:A), C4(KILIT:A), C5(KILIT:B)
+[000.151s] [KURTARMA  ] Kurban secilen is parcacigi: C3 (toplam secilme: 1) -> kilit geri alma (rollback) tetiklendi
+[000.188s] [KURTARMA  ] Is parcacigi C3 geri alma (rollback) uyguluyor: B_MUTEX kilidi birakildi, A_MUTEX talebi iptal edildi
+[000.188s] [SENK      ] Is parcacigi C3, B_MUTEX kilidini birakti
+[000.188s] [SENK      ] Is parcacigi C1, B_MUTEX kilidini aldi
+[000.188s] [SENK      ] Is parcacigi C1, B_MUTEX kilidini birakti
+[000.188s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini birakti
+[000.188s] [SENK      ] Is parcacigi P3, B_MUTEX kilidini aldi
+[000.188s] [URETIM    ] Is parcacigi P3, B tamponuna oge #300003 ekledi (doluluk: 4/5)
+[000.188s] [SENK      ] Is parcacigi P3, B_MUTEX kilidini birakti
+[000.188s] [SENK      ] Is parcacigi C5, B_MUTEX kilidini aldi
+[000.188s] [TUKETIM   ] Is parcacigi C5, B tamponundan oge #300001 tuketti (doluluk: 3/5)
+[000.188s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini aldi
+[000.188s] [URETIM    ] Is parcacigi P2, A tamponuna oge #200003 ekledi (doluluk: 4/5)
+[000.188s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini birakti
+[000.188s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini aldi
+[000.188s] [URETIM    ] Is parcacigi P1, A tamponuna oge #100003 ekledi (doluluk: 5/5)
+[000.188s] [SENK      ] Is parcacigi C5, B_MUTEX kilidini birakti
+[000.188s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini birakti
+[000.188s] [SENK      ] Is parcacigi C4, A_MUTEX kilidini aldi
+[000.188s] [TUKETIM   ] Is parcacigi C4, A tamponundan oge #100001 tuketti (doluluk: 4/5)
+[000.188s] [SENK      ] Is parcacigi C4, A_MUTEX kilidini birakti
+[000.188s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini aldi
+[000.188s] [SENK      ] Is parcacigi P4, B_MUTEX kilidini aldi
+[000.188s] [URETIM    ] Is parcacigi P4, B tamponuna oge #400003 ekledi (doluluk: 4/5)
+[000.188s] [SENK      ] Is parcacigi P4, B_MUTEX kilidini birakti
+[000.193s] [SENK      ] Is parcacigi C2, B_MUTEX kilidini aldi
+[000.193s] [TUKETIM   ] Is parcacigi C2, A tamponundan oge #100002 tuketti (doluluk: 3/5)
+[000.193s] [URETIM    ] Is parcacigi C2, B tamponuna oge #101002 ekledi (doluluk: 5/5)
+[000.193s] [SENK      ] Is parcacigi C2, B_MUTEX kilidini birakti
+[000.193s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini birakti
+[000.193s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini aldi
+[000.198s] [SENK      ] Is parcacigi C5, B_MUTEX kilidini aldi
+[000.198s] [TUKETIM   ] Is parcacigi C5, B tamponundan oge #300002 tuketti (doluluk: 4/5)
+[000.198s] [SENK      ] Is parcacigi C5, B_MUTEX kilidini birakti
+[000.198s] [SENK      ] Is parcacigi C1, B_MUTEX kilidini aldi
+[000.198s] [SENK      ] Is parcacigi C1, B_MUTEX kilidini birakti
+[000.198s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini birakti
+[000.198s] [SENK      ] Is parcacigi P3, B_MUTEX kilidini aldi
+[000.198s] [URETIM    ] Is parcacigi P3, B tamponuna oge #300004 ekledi (doluluk: 5/5)
+[000.198s] [SENK      ] Is parcacigi P3, B_MUTEX kilidini birakti
+[000.198s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini aldi
+[000.198s] [URETIM    ] Is parcacigi P2, A tamponuna oge #200004 ekledi (doluluk: 4/5)
+[000.198s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini birakti
+[000.198s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini aldi
+[000.200s] [SENK      ] Is parcacigi C3, B_MUTEX kilidini aldi
+[000.252s] [KILITLENME] DEADLOCK TESPIT EDILDI (#4)! WFG Cevrimi: [C2 -> C3 -> C2] | RAG: [C2 -(B_MUTEX)-> C3 -(A_MUTEX)-> C2] | Bloke (9): P1(KILIT:A), P2(DOLU:A), P3(DOLU:B), P4(DOLU:B), C1(KILIT:A), C2(KILIT:B), C3(KILIT:A), C4(KILIT:A), C5(KILIT:B)
+[000.252s] [KURTARMA  ] Kurban secilen is parcacigi: C2 (toplam secilme: 2) -> kilit geri alma (rollback) tetiklendi
+[000.258s] [KURTARMA  ] Is parcacigi C2 geri alma (rollback) uyguluyor: A_MUTEX kilidi birakildi, B_MUTEX talebi iptal edildi
+[000.258s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini birakti
+[000.258s] [SENK      ] Is parcacigi C4, A_MUTEX kilidini aldi
+[000.258s] [TUKETIM   ] Is parcacigi C4, A tamponundan oge #200002 tuketti (doluluk: 3/5)
+[000.258s] [SENK      ] Is parcacigi C4, A_MUTEX kilidini birakti
+[000.258s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini aldi
+[000.258s] [URETIM    ] Is parcacigi P1, A tamponuna oge #100004 ekledi (doluluk: 4/5)
+[000.258s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini birakti
+[000.258s] [SENK      ] Is parcacigi C3, A_MUTEX kilidini aldi
+[000.258s] [SENK      ] Is parcacigi C3, A_MUTEX kilidini birakti
+[000.258s] [SENK      ] Is parcacigi C3, B_MUTEX kilidini birakti
+[000.258s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini aldi
+[000.258s] [SENK      ] Is parcacigi C5, B_MUTEX kilidini aldi
+[000.258s] [TUKETIM   ] Is parcacigi C5, B tamponundan oge #400002 tuketti (doluluk: 4/5)
+[000.258s] [SENK      ] Is parcacigi C5, B_MUTEX kilidini birakti
+[000.258s] [SENK      ] Is parcacigi P4, B_MUTEX kilidini aldi
+[000.258s] [URETIM    ] Is parcacigi P4, B tamponuna oge #400004 ekledi (doluluk: 5/5)
+[000.258s] [SENK      ] Is parcacigi P4, B_MUTEX kilidini birakti
+[000.261s] [SENK      ] Is parcacigi C3, B_MUTEX kilidini aldi
+[000.302s] [KILITLENME] DEADLOCK TESPIT EDILDI (#5)! WFG Cevrimi: [C1 -> C3 -> C1] | RAG: [C1 -(B_MUTEX)-> C3 -(A_MUTEX)-> C1] | Bloke (9): P1(DOLU:A), P2(KILIT:A), P3(DOLU:B), P4(DOLU:B), C1(KILIT:B), C2(KILIT:A), C3(KILIT:A), C4(KILIT:A), C5(KILIT:B)
+[000.302s] [KURTARMA  ] Kurban secilen is parcacigi: C1 (toplam secilme: 2) -> kilit geri alma (rollback) tetiklendi
+[000.320s] [KURTARMA  ] Is parcacigi C1 geri alma (rollback) uyguluyor: A_MUTEX kilidi birakildi, B_MUTEX talebi iptal edildi
+[000.320s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini birakti
+[000.320s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini aldi
+[000.320s] [URETIM    ] Is parcacigi P2, A tamponuna oge #200005 ekledi (doluluk: 5/5)
+[000.320s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini birakti
+[000.320s] [SENK      ] Is parcacigi C4, A_MUTEX kilidini aldi
+[000.320s] [TUKETIM   ] Is parcacigi C4, A tamponundan oge #200003 tuketti (doluluk: 4/5)
+[000.320s] [SENK      ] Is parcacigi C4, A_MUTEX kilidini birakti
+[000.320s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini aldi
+[000.320s] [URETIM    ] Is parcacigi P1, A tamponuna oge #100005 ekledi (doluluk: 5/5)
+[000.320s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini birakti
+[000.320s] [SENK      ] Is parcacigi C3, A_MUTEX kilidini aldi
+[000.320s] [SENK      ] Is parcacigi C3, A_MUTEX kilidini birakti
+[000.320s] [SENK      ] Is parcacigi C3, B_MUTEX kilidini birakti
+[000.320s] [SENK      ] Is parcacigi C5, B_MUTEX kilidini aldi
+[000.320s] [TUKETIM   ] Is parcacigi C5, B tamponundan oge #300003 tuketti (doluluk: 4/5)
+[000.320s] [SENK      ] Is parcacigi C5, B_MUTEX kilidini birakti
+[000.320s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini aldi
+[000.320s] [SENK      ] Is parcacigi P4, B_MUTEX kilidini aldi
+[000.320s] [URETIM    ] Is parcacigi P4, B tamponuna oge #400005 ekledi (doluluk: 5/5)
+[000.320s] [SENK      ] Is parcacigi P4, B_MUTEX kilidini birakti
+[000.323s] [SENK      ] Is parcacigi C3, B_MUTEX kilidini aldi
+[000.353s] [KILITLENME] DEADLOCK TESPIT EDILDI (#6)! WFG Cevrimi: [C2 -> C3 -> C2] | RAG: [C2 -(B_MUTEX)-> C3 -(A_MUTEX)-> C2] | Bloke (9): P1(DOLU:A), P2(DOLU:A), P3(DOLU:B), P4(DOLU:B), C1(KILIT:A), C2(KILIT:B), C3(KILIT:A), C4(KILIT:A), C5(KILIT:B)
+[000.353s] [KURTARMA  ] Kurban secilen is parcacigi: C3 (toplam secilme: 2) -> kilit geri alma (rollback) tetiklendi
+... [ara satirlar ozetleme amaciyla kisaltildi] ...
+[059.813s] [SENK      ] Is parcacigi C5, B_MUTEX kilidini birakti
+[059.813s] [SENK      ] Is parcacigi P3, B_MUTEX kilidini aldi
+[059.813s] [URETIM    ] Is parcacigi P3, B tamponuna oge #300462 ekledi (doluluk: 5/5)
+[059.813s] [SENK      ] Is parcacigi P3, B_MUTEX kilidini birakti
+[059.816s] [SENK      ] Is parcacigi C3, B_MUTEX kilidini aldi
+[059.824s] [KILITLENME] DEADLOCK TESPIT EDILDI (#931)! WFG Cevrimi: [C1 -> C3 -> C1] | RAG: [C1 -(B_MUTEX)-> C3 -(A_MUTEX)-> C1] | Bloke (7): P1(DOLU:A), P2(DOLU:A), P4(DOLU:B), C1(KILIT:B), C3(KILIT:A), C4(KILIT:A), C5(KILIT:B)
+[059.824s] [KURTARMA  ] Kurban secilen is parcacigi: C1 (toplam secilme: 311) -> kilit geri alma (rollback) tetiklendi
+[059.860s] [KURTARMA  ] Is parcacigi C1 geri alma (rollback) uyguluyor: A_MUTEX kilidi birakildi, B_MUTEX talebi iptal edildi
+[059.860s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini birakti
+[059.860s] [SENK      ] Is parcacigi C4, A_MUTEX kilidini aldi
+[059.860s] [TUKETIM   ] Is parcacigi C4, A tamponundan oge #200349 tuketti (doluluk: 4/5)
+[059.860s] [SENK      ] Is parcacigi C4, A_MUTEX kilidini birakti
+[059.860s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini aldi
+[059.860s] [URETIM    ] Is parcacigi P1, A tamponuna oge #100356 ekledi (doluluk: 5/5)
+[059.860s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini birakti
+[059.860s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini aldi
+[059.874s] [KILITLENME] DEADLOCK TESPIT EDILDI (#932)! WFG Cevrimi: [C2 -> C3 -> C2] | RAG: [C2 -(B_MUTEX)-> C3 -(A_MUTEX)-> C2] | Bloke (8): P1(DOLU:A), P2(DOLU:A), P3(DOLU:B), P4(DOLU:B), C2(KILIT:B), C3(KILIT:A), C4(KILIT:A), C5(KILIT:B)
+[059.874s] [KURTARMA  ] Kurban secilen is parcacigi: C2 (toplam secilme: 311) -> kilit geri alma (rollback) tetiklendi
+[059.923s] [KURTARMA  ] Is parcacigi C2 geri alma (rollback) uyguluyor: A_MUTEX kilidi birakildi, B_MUTEX talebi iptal edildi
+[059.923s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini birakti
+[059.923s] [SENK      ] Is parcacigi C3, A_MUTEX kilidini aldi
+[059.923s] [SENK      ] Is parcacigi C3, A_MUTEX kilidini birakti
+[059.923s] [SENK      ] Is parcacigi C3, B_MUTEX kilidini birakti
+[059.923s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini aldi
+[059.923s] [SENK      ] Is parcacigi C5, B_MUTEX kilidini aldi
+[059.923s] [TUKETIM   ] Is parcacigi C5, B tamponundan oge #300460 tuketti (doluluk: 4/5)
+[059.923s] [SENK      ] Is parcacigi C5, B_MUTEX kilidini birakti
+[059.923s] [SENK      ] Is parcacigi P4, B_MUTEX kilidini aldi
+[059.923s] [URETIM    ] Is parcacigi P4, B tamponuna oge #400431 ekledi (doluluk: 5/5)
+[059.923s] [SENK      ] Is parcacigi P4, B_MUTEX kilidini birakti
+[059.926s] [SENK      ] Is parcacigi C3, B_MUTEX kilidini aldi
+[059.975s] [KILITLENME] DEADLOCK TESPIT EDILDI (#933)! WFG Cevrimi: [C1 -> C3 -> C1] | RAG: [C1 -(B_MUTEX)-> C3 -(A_MUTEX)-> C1] | Bloke (9): P1(DOLU:A), P2(DOLU:A), P3(DOLU:B), P4(DOLU:B), C1(KILIT:B), C2(KILIT:A), C3(KILIT:A), C4(KILIT:A), C5(KILIT:B)
+[059.975s] [KURTARMA  ] Kurban secilen is parcacigi: C3 (toplam secilme: 311) -> kilit geri alma (rollback) tetiklendi
+[059.984s] [KURTARMA  ] Is parcacigi C3 geri alma (rollback) uyguluyor: B_MUTEX kilidi birakildi, A_MUTEX talebi iptal edildi
+[059.984s] [SENK      ] Is parcacigi C3, B_MUTEX kilidini birakti
+[059.984s] [SENK      ] Is parcacigi C5, B_MUTEX kilidini aldi
+[059.984s] [TUKETIM   ] Is parcacigi C5, B tamponundan oge #400429 tuketti (doluluk: 4/5)
+[059.984s] [SENK      ] Is parcacigi C5, B_MUTEX kilidini birakti
+[059.984s] [SENK      ] Is parcacigi C1, B_MUTEX kilidini aldi
+[059.984s] [SENK      ] Is parcacigi C1, B_MUTEX kilidini birakti
+[059.984s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini birakti
+[059.984s] [SENK      ] Is parcacigi C4, A_MUTEX kilidini aldi
+[059.984s] [TUKETIM   ] Is parcacigi C4, A tamponundan oge #100353 tuketti (doluluk: 4/5)
+[059.984s] [SENK      ] Is parcacigi P3, B_MUTEX kilidini aldi
+[059.984s] [URETIM    ] Is parcacigi P3, B tamponuna oge #300463 ekledi (doluluk: 5/5)
+[059.984s] [SENK      ] Is parcacigi P3, B_MUTEX kilidini birakti
+[059.984s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini aldi
+[059.984s] [SENK      ] Is parcacigi C4, A_MUTEX kilidini birakti
+[059.989s] [SENK      ] Is parcacigi C2, B_MUTEX kilidini aldi
+[059.989s] [SENK      ] Is parcacigi C2, B_MUTEX kilidini birakti
+[059.989s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini birakti
+[059.989s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini aldi
+[059.989s] [URETIM    ] Is parcacigi P2, A tamponuna oge #200351 ekledi (doluluk: 5/5)
+[059.989s] [SENK      ] Is parcacigi P2, A_MUTEX kilidini birakti
+[059.989s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini aldi
+[059.994s] [SENK      ] Is parcacigi C5, B_MUTEX kilidini aldi
+[059.994s] [TUKETIM   ] Is parcacigi C5, B tamponundan oge #300461 tuketti (doluluk: 4/5)
+[059.994s] [SENK      ] Is parcacigi C5, B_MUTEX kilidini birakti
+[059.994s] [SENK      ] Is parcacigi P4, B_MUTEX kilidini aldi
+[059.994s] [URETIM    ] Is parcacigi P4, B tamponuna oge #400432 ekledi (doluluk: 5/5)
+[059.994s] [SENK      ] Is parcacigi P4, B_MUTEX kilidini birakti
+[059.995s] [SENK      ] Is parcacigi C1, B_MUTEX kilidini aldi
+[059.995s] [SENK      ] Is parcacigi C1, B_MUTEX kilidini birakti
+[059.995s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini birakti
+[059.995s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini aldi
+[060.000s] [SENK      ] Is parcacigi C2, B_MUTEX kilidini aldi
+[060.000s] [SENK      ] Is parcacigi C2, B_MUTEX kilidini birakti
+[060.000s] [SENK      ] Is parcacigi C2, A_MUTEX kilidini birakti
+[060.000s] [SENK      ] Is parcacigi C3, B_MUTEX kilidini aldi
+[060.000s] [SENK      ] Is parcacigi C4, A_MUTEX kilidini aldi
+[060.000s] [TUKETIM   ] Is parcacigi C4, A tamponundan oge #100354 tuketti (doluluk: 4/5)
+[060.000s] [SENK      ] Is parcacigi C4, A_MUTEX kilidini birakti
+[060.000s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini aldi
+[060.001s] [SISTEM    ] Calisma suresi tamamlandi; is parcaciklari sonlandiriliyor...
+[060.005s] [SENK      ] Is parcacigi C3, B_MUTEX kilidini birakti
+[060.005s] [SENK      ] Is parcacigi C1, A_MUTEX kilidini birakti
+[060.005s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini aldi
+[060.006s] [URETIM    ] Is parcacigi P1, A tamponuna oge #100357 ekledi (doluluk: 5/5)
+[060.006s] [SENK      ] Is parcacigi P1, A_MUTEX kilidini birakti
+[060.025s] [SISTEM    ] Kilitlenme tespit modulu sonlandirildi.
